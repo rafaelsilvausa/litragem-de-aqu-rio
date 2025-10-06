@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de litros em aquario</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cabecalho">
+            <h1>Calcule a litragem</h1>
+            <p>Calcule a litragem do seu aquario.</p>
+        
+        </div>
+        
+
+        <form class="form">
+                <label for="altura">Altura</label>
+                <input type="text" name="altura" value="0" id="altura" placeholder="Informe a altura do aquario.">
+                <label for="largura">Largura</label>
+                <input type="text" name="largura" value="0" id="largura" placeholder="Informe a largura do seu aquario.">
+                <label for="comprimento">Comprimento</label>
+                <input type="text" name="comprimento" value="0" id="comprimento" placeholder="Informe o comprimento de seu aquario.">
+                <label for="Resultado">Resultado Litros</label>
+                <input type="text" name="resultado" id="resultado" value="0" placeholder="O resultado em litros.">
+                <button onclick="calcular()" type="button">Calcular</button>
+        </form>
+    
+        <div class="rodape">
+          <p class="footer1">Forneça as seguintes medidas de seu aquario, largura, altura e comprimento.</p>
+          <p class="copy">Rafael do Espirito Santo Silva &copy;</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
